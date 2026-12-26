@@ -32,7 +32,7 @@ export default function WelcomePage({ user, onPick, onAuth, onLogout }) {
 
       <section className="hero">
         <div className="hero-eyebrow"><Icon name="sun" size={15} /> {weekdayName(today)}, {formatLong(today)}</div>
-        <h1 className="hero-title"><span className="hl">Добредојде!</span>{user ? `, ${user.username}` : ''}</h1>
+        <h1 className="hero-title"><span className="hl">Добредојде</span>{user ? `, ${user.username}` : ''}</h1>
         <p className="hero-sub">Твојот личен дневник — белешки, оброци, суплементи и спомени, на едно место.</p>
       </section>
 
